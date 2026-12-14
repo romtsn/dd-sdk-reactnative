@@ -1,6 +1,6 @@
 {
     "name": "@datadog/mobile-react-native-session-replay",
-    "version": "3.13.0",
+    "version": "3.14.0",
     "description": "A client-side React Native module to enable session replay with Datadog",
     "keywords": [
         "datadog",
@@ -28,6 +28,8 @@
         "android/consumer-proguard-rules.pro",
         "android/src/**",
         "ios/Sources/**",
+        "ios/SwiftPM/**",
+        "Package.swift",
         "ios/DatadogSDKReactNativeSessionReplay.xcodeproj/project.xcworkspace/xcsharedata",
         "ios/DatadogSDKReactNativeSessionReplay.xcodeproj/project.xcworkspace/*.xcworkspacedata",
         "ios/DatadogSDKReactNativeSessionReplay.xcodeproj/*.pbxproj",
@@ -96,6 +98,9 @@
                 "DdSessionReplay": "DdSessionReplay"
             }
         }
+    },
+    "swiftpmConfig": {
+        "name": "DatadogSDKReactNativeSessionReplay"
     },
     "dependencies": {
         "chokidar": "^4.0.3"
